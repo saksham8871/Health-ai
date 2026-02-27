@@ -1,0 +1,56 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+/.vite
+
+# Vite cache
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+server/.env
+
+#! Keep an example env file in repo
+!.env.example
+
+# Editor directories and files
+.vscode/
+.idea/
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Test output
+jest.config.ts
+
+# Temporary
+.cache/
+tmp/
+temp/
+
+# Misc
+.env.*
+*.log
+*.pem
+*.key
+
+# Cloudinary / uploads (if any local uploads)
+uploads/
